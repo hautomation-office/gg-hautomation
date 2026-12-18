@@ -16,9 +16,16 @@
       the public, and no one else can sign in to it.</p>
 
     <h2>What data it accesses</h2>
-    <p>The app asks Google for one permission: read-only access to Gmail
-      (<code>https://www.googleapis.com/auth/gmail.readonly</code>). With it, the app can read messages,
-      threads and labels. It cannot send, delete, change or label mail.</p>
+    <p>Each of Dan's Google accounts grants the app only the permissions it needs. Across those accounts,
+      the app asks Google for:</p>
+    <ul>
+      <li>Gmail: read messages (<code>gmail.readonly</code>), send mail (<code>gmail.send</code>),
+        and add or change labels (<code>gmail.labels</code>, <code>gmail.modify</code>). It does not delete mail.</li>
+      <li>Google Calendar: read and manage events (<code>calendar</code>).</li>
+      <li>Google Analytics: read-only reports (<code>analytics.readonly</code>).</li>
+      <li>Google Search Console: search reports and site checks (<code>webmasters</code>).</li>
+      <li>Google Cloud Storage: read-only access to files (<code>devstorage.read_only</code>).</li>
+    </ul>
 
     <h2>Google Drive (GG Hautomation Drive)</h2>
     <p>A second app, GG Hautomation Drive, asks Google for one permission: access only to the Drive files
@@ -27,13 +34,14 @@
       or delete any other file in the Drive.</p>
 
     <h2>How the data is used</h2>
-    <p>The app reads mail only so that Dan's own AI assistants can summarize it and point out what
-      needs his attention. The data is not used for advertising, is not sold, and is not used to train
-      general AI models.</p>
+    <p>Dan's own AI assistants use this access to work for him: they summarize mail and point out what
+      needs his attention, send and file mail for his own projects, manage his calendar, and read
+      website and app statistics to report on them. The data is not used for advertising, is not sold,
+      and is not used to train general AI models.</p>
 
     <h2>Where the data is stored</h2>
-    <p>Sign-in tokens are stored encrypted on Dan's own computer. Mail is processed there. The assistants may
-      keep their own summaries and notes on that computer, but they do not keep a copy of the mailbox. To write summaries, the assistants send mail content to the
+    <p>Sign-in tokens are stored encrypted on Dan's own computer. Data is processed there. The assistants may
+      keep their own summaries and notes on that computer, but they do not keep a copy of the mailbox. To do their work, the assistants send the data they need to the
       AI model provider Dan uses, under that provider's terms.</p>
 
     <h2>Sharing</h2>
